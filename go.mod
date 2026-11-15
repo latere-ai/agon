@@ -2,7 +2,7 @@ module latere.ai/x/agon
 
 go 1.27.0
 
-toolchain go1.27.3
+toolchain go1.27.4
 
 require (
 	latere.ai/x/pkg v0.113.0

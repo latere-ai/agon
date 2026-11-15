@@ -26,6 +26,8 @@ that it sorts above them and `@latest` resolves to it.
 
 ### Changed
 
+- Built with Go 1.27.4, which fixes GO-2026-6859.
+
 - **A diff over 4 MiB is refused.** `input.Compute` and `Engine.Run`
   return an error wrapping `input.ErrDiffTooLarge`, from the constant
   `input.MaxDiffBytes`. Every critic round sends the whole diff, and 4 MiB
