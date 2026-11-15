@@ -693,7 +693,7 @@ func updateLedgerFromDefense(sess *state.Session, forkIdx int, response string, 
 	for _, m := range matches {
 		verb, id := strings.ToLower(m[1]), m[2]
 		if verb == "push-back" {
-			// Stays open; orchestrator currently does not track count.
+			// A push-back leaves the attack open; the loop keeps no count of them.
 			continue
 		}
 		if cur, ok := known[id]; !ok || cur.CriticIndex != forkIdx {
