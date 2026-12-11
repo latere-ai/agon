@@ -26,7 +26,8 @@ that it sorts above them and `@latest` resolves to it.
 
 ### Changed
 
-- Built with Go 1.27.4, which fixes GO-2026-6859.
+- Built with Go 1.27.5, which fixes GO-2026-7037, GO-2026-7038, GO-2026-7039,
+  GO-2026-7049, GO-2026-7051, and GO-2026-7052.
 
 - **A diff over 4 MiB is refused.** `input.Compute` and `Engine.Run`
   return an error wrapping `input.ErrDiffTooLarge`, from the constant
